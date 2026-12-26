@@ -4,18 +4,18 @@ import { useMemo } from 'react'
 import { motion } from 'framer-motion'
 import { PageHero, useActiveSection, scrollToId } from '@/components/ui'
 import { ArticleBody } from '@/components/RichText'
-import { privacyBlocks, termsBlocks, legalDates } from '@/data/legal'
+import { privacyBlocks, termsBlocks, legalDates, termsDates } from '@/data/legal'
 import { slugify } from '@/data/insights'
 import { site } from '@/config/site'
 
-function LegalPage({ eyebrow, title, blocks }) {
+function LegalPage({ eyebrow, title, blocks, dates }) {
   const toc = useMemo(() => blocks.filter((b) => b.t === 'h2').map((b) => ({ id: slugify(b.c), label: b.c })), [blocks])
   const ids = useMemo(() => toc.map((t) => t.id), [toc])
   const active = useActiveSection(ids)
 
   return (
     <>
-      <PageHero eyebrow={eyebrow} title={title} intro={`Effective ${legalDates.effective}. Last updated ${legalDates.updated}.`} />
+      <PageHero eyebrow={eyebrow} title={title} intro={`Effective ${dates.effective}. Last updated ${dates.updated}.`} />
       <section className="pb-16 sm:pb-20">
         <div className="container-site grid gap-12 lg:grid-cols-[minmax(0,1fr)_260px]">
           <div className="max-w-[760px] [&_li]:text-[16px] [&_p]:text-[16px]">
@@ -54,10 +54,10 @@ function LegalPage({ eyebrow, title, blocks }) {
 
 export function Privacy() {
   const blocks = useMemo(() => privacyBlocks(site.emails.compliance), [])
-  return <LegalPage eyebrow="Legal" title="Privacy & Cookie Policy" blocks={blocks} />
+  return <LegalPage eyebrow="Legal" title="Privacy & Cookie Policy" blocks={blocks} dates={legalDates} />
 }
 
 export function Terms() {
   const blocks = useMemo(() => termsBlocks(site.emails.compliance), [])
-  return <LegalPage eyebrow="Legal" title="Terms & Conditions" blocks={blocks} />
+  return <LegalPage eyebrow="Legal" title="Terms & Conditions" blocks={blocks} dates={termsDates} />
 }

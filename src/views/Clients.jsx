@@ -15,7 +15,7 @@ const commitments = [
   ['Fewer, better profiles', 'Screener answers come with every profile.'],
   ['Compliance by default', 'Conflict checks and your restricted list, every time.'],
   ['One team, start to finish', 'The person who scopes your project delivers it.'],
-  ['Clear pricing up front', 'A rate card before any work begins.'],
+  ['Clear pricing up front', 'A clear quote before any work begins. No subscription, no minimum.'],
   ['Honest timelines', 'First profiles usually in 24–48 hours, and longer briefs flagged on day one.'],
 ]
 

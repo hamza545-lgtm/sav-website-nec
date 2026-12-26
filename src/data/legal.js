@@ -6,6 +6,7 @@
 // ─────────────────────────────────────────────────────────────
 
 export const legalDates = { effective: 'January 1, 2026', updated: 'October 15, 2026' }
+export const termsDates = { effective: 'January 1, 2026', updated: 'December 26, 2026' }
 
 export const privacyBlocks = (email) => [
   {
@@ -246,7 +247,7 @@ export const termsBlocks = (email) => [
   { t: 'h2', c: '6. Fees and payment' },
   {
     t: 'p',
-    c: 'Client fees are set out in a rate card, proposal or agreement before work begins. Expert compensation is agreed before each engagement and paid after the engagement is completed. Savnec may withhold payment for engagements that breach these Terms.',
+    c: 'Client fees are set out in a quote, proposal or agreement before work begins. Expert compensation is agreed before each engagement and paid after the engagement is completed. Savnec may withhold payment for engagements that breach these Terms.',
   },
 
   { t: 'h2', c: '7. Prohibited conduct' },

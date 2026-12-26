@@ -296,7 +296,7 @@ export const faqs = {
     },
     {
       q: 'How is pricing structured?',
-      a: 'Pricing depends on format, volume and specialization. We share a clear rate card during scoping, before any work begins, so there are no surprises on the invoice.',
+      a: 'You pay per call or interview, with no subscription and no minimum spend. You get a clear quote for each project before any work begins, so there are no surprises on the invoice.',
     },
   ],
   Experts: [

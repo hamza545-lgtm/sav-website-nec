@@ -28,7 +28,7 @@ export const pageMeta = {
   },
   '/clients': {
     title: 'For Clients: Research, Investment & Strategy Teams',
-    updated: '2026-10-28',
+    updated: '2026-12-26',
     description:
       'Savnec supports market research firms, corporations, consulting teams and private equity with experts screened for each brief, usually in 24 to 48 hours.',
   },
@@ -63,7 +63,7 @@ export const pageMeta = {
   },
   '/faqs': {
     title: 'FAQs',
-    updated: '2026-10-28',
+    updated: '2026-12-26',
     description: 'Answers to common questions from Savnec clients and experts about timelines, pricing, payment and compliance.',
   },
   '/careers': {
@@ -93,7 +93,7 @@ export const pageMeta = {
   },
   '/terms': {
     title: 'Terms & Conditions',
-    updated: '2026-10-15',
+    updated: '2026-12-26',
     description: 'The terms that govern use of the Savnec website and participation in the Savnec expert network.',
   },
 }
